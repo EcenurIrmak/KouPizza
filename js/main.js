@@ -6,7 +6,7 @@
 (function($) {
 
 	"use strict";
-
+/*
 	$(window).stellar({
     responsive: true,
     parallaxBackgrounds: true,
@@ -21,7 +21,7 @@
   // Scrollax
   $.Scrollax();
 
-
+*/
 	var fullHeight = function() {
 
 		$('.js-fullheight').css('height', $(window).height());
@@ -43,7 +43,7 @@
 	loader();
 
 	// Scrollax
-   $.Scrollax();
+  // $.Scrollax();
 
 	var carousel = function() {
 		$('.home-slider').owlCarousel({
