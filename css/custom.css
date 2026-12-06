@@ -1,0 +1,12 @@
+.skip-link{position:absolute;left:-999px;top:0;background:#fac564;color:#000;padding:8px 14px;z-index:9999}.skip-link:focus{left:0}
+a:focus,button:focus,input:focus,textarea:focus,.nav-link:focus{outline:3px solid #fac564!important;outline-offset:2px}
+.ftco-navbar-light .navbar-nav > .nav-item .dropdown-menu{background:#1a1a1a;border:0;border-radius:0;min-width:200px}
+.ftco-navbar-light .navbar-nav > .nav-item .dropdown-menu .dropdown-item{color:#fff;padding:.6rem 1.2rem;transition:all .2s}
+.ftco-navbar-light .navbar-nav > .nav-item .dropdown-menu .dropdown-item:hover,.ftco-navbar-light .navbar-nav > .nav-item .dropdown-menu .dropdown-item:focus{background:#fac564;color:#000}
+@media(min-width:992px){.ftco-navbar-light .navbar-nav > .nav-item.dropdown:hover > .dropdown-menu{display:block;margin-top:0}}
+.slider-item[data-href]{cursor:pointer}.price-detay{color:#fac564}main label{color:#fff}
+.nav-pills .nav-link{color:#fff;border-radius:30px;margin:0 4px}.nav-pills .nav-link.active{background:#fac564;color:#000}
+.blog-entry .block-20{transition:transform .3s}.blog-entry:hover .block-20{transform:scale(1.03)}
+.modal-content{background:#1a1a1a;color:#fff}.modal-content a{color:#fac564}.close{color:#fff}
+.sayi{font-size:3rem;font-weight:700;color:#fac564}.grafik-kutu{background:rgba(255,255,255,.05);padding:20px;border-radius:8px}
+#oneri-formu .form-control{background:#fff;color:#000}
