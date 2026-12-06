@@ -2,11 +2,8 @@
 
 **Ecenur Irmak (241307089)**
 Bilişim Sistemleri Mühendisliği Bölümü, Teknoloji Fakültesi, Kocaeli Üniversitesi
-TBL303 Web Tasarımı Dersi, 2026–2027 Güz Dönemi
+Web Tasarımı Dersi, 2026–2027 Güz Dönemi
 
-- **GitHub:** https://github.com/EcenurIrmak/KouPizza
-- **Canlı site:** https://ecenurirmak.github.io/KouPizza/
-- **Proje dosyaları:** https://drive.google.com/file/d/1OX0KkqIc8hU36u0eo_mLAnjOfle_PPQs/view?usp=sharing
 
 ## Özet
 
