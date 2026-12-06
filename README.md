@@ -74,6 +74,8 @@ Site Chrome tarayıcısında masaüstü ve mobil genişliklerinde denenmiştir. 
 |---|---|
 | Alt menüler beyaz zeminde beyaz yazıyla görünüyordu | Şablonun daha yüksek özgüllüklü kuralı aşılarak menü koyu zemin ve açık yazıya çevrildi |
 | Kategori filtresi çalışmıyordu | Kartlardaki `d-flex` sınıfı `!important` kullandığı için gizleme kuralı da `!important` yapıldı |
+| Alt menüler telefonda açılmıyordu | Şablonun fare üzerine gelince açan ve `#` bağlantılarına bağlanan kodları dokunmatik cihazlarda devre dışı bırakıldı, açma ve kapama Bootstrap'e bırakıldı |
+| Bilgisayarda "Ürünlerimiz" ve "Birimlerimiz" başlıklarına tıklayınca bir şey olmuyordu | Başlıklara tıklayınca ürünler ve şubeler sayfaları açılacak şekilde düzenlendi, alt menü üzerine gelince görünmeye devam etti |
 | Sunucu kodu olmadan form ve yönetim | Form `mailto` ile, yönetim paneli yalnızca tarayıcıda çalışan JavaScript ile tasarlandı |
 | Şablondaki harita kodu API anahtarı istiyordu | Gömülü Google Haritalar çerçevesine geçildi |
 | Şablon İngilizce ve farklı amaçlı sayfalar içeriyordu | Sayfalar yeniden eşlendi, kullanılmayan bölümler kaldırıldı, üst ve alt bilgi tutarlı bırakıldı |
