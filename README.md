@@ -44,7 +44,7 @@ Bootstrap 4 üzerine kurulu **Pizza** isimli responsive şablon seçilmiştir.
 | Slider | Owl Carousel hazır | Ürüne bağlandı, otomatik ve tıklanabilir yapıldı |
 | Alt menü | Yok | Ürünlerimiz ve Birimlerimiz açılır menüleri eklendi |
 | Duyuru modalı | Blog kartları var | Modal pencere ve arşiv sayfası eklendi |
-| Grafik | Hazır grafik/sayaç | Chart.js ile 4 grafik eklendi |
+| Grafik | Sayaç | Chart.js ile 4 grafik eklendi |
 | İçerik yönetimi | Düzenlenebilir demo içerik | Statik admin arayüzleri tasarlandı |
 | Harita / form | Form ve harita alanı var | Google Haritalar iframe ve e-posta mantığı eklendi |
 
