@@ -10,3 +10,4 @@ a:focus,button:focus,input:focus,textarea:focus,.nav-link:focus{outline:3px soli
 .modal-content{background:#1a1a1a;color:#fff}.modal-content a{color:#fac564}.close{color:#fff}
 .sayi{font-size:3rem;font-weight:700;color:#fac564}.grafik-kutu{background:rgba(255,255,255,.05);padding:20px;border-radius:8px}
 #oneri-formu .form-control{background:#fff;color:#000}
+@media (max-width: 991px) {body { background-attachment: scroll !important; }}
