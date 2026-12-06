@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Duyuru Yönetimi | KOÜ Pizza Yönetim</title>
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="admin.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <nav class="navbar navbar-dark bg-dark">
+      <span class="navbar-brand mb-0">KOÜ Pizza · Yönetim Paneli</span>
+      <a class="btn btn-sm btn-warning" href="../index.html">Siteye Dön</a>
+    </nav>
+    <div class="container-fluid">
+      <div class="row">
+        <aside class="col-md-3 col-lg-2 p-3 bg-light">
+          <div class="list-group" role="navigation" aria-label="Yönetim menüsü">
+            <a class="list-group-item list-group-item-action" href="index.html">Panel</a>
+            <a class="list-group-item list-group-item-action" href="urunler.html">Ürünler</a>
+            <a class="list-group-item list-group-item-action active" href="duyurular.html">Duyurular</a>
+            <a class="list-group-item list-group-item-action" href="sayfalar.html">Sayfa İçerikleri</a>
+          </div>
+        </aside>
+        <main id="icerik" class="col-md-9 col-lg-10 p-4">
+          <h1 class="h3 mb-4">Duyuru Yönetimi</h1>
+          <div class="row">
+            <div class="col-lg-5">
+              <form class="admin-form" data-tablo="#t-duyuru" data-cols="baslik,tarih,dosyalar" novalidate>
+                <h2 class="h5">Yeni Duyuru Ekle</h2>
+                <div class="form-group">
+                  <label for="baslik">Başlık</label>
+                  <input id="baslik" name="baslik" type="text" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label for="tarih">Tarih</label>
+                  <input id="tarih" name="tarih" type="date" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label for="icerik">İçerik</label>
+                  <textarea id="icerik" name="icerik" rows="4" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="dosyalar">Ekler (PDF, Word, resim)</label>
+                  <input id="dosyalar" name="dosyalar" type="file" class="form-control-file" multiple accept=".pdf,.doc,.docx,image/*">
+                  <small class="form-text text-muted">Birden fazla dosya türü seçilebilir.</small>
+                </div>
+                <button class="btn btn-primary" type="submit">Yayınla</button>
+              </form>
+            </div>
+            <div class="col-lg-7">
+              <h2 class="h5">Yayındaki Duyurular (yeniden eskiye)</h2>
+              <div class="table-responsive">
+                <table class="table table-sm table-striped" id="t-duyuru">
+                  <thead><tr><th>Başlık</th><th>Tarih</th><th>Ekler</th><th>İşlem</th></tr></thead>
+                  <tbody>
+                    <tr>
+                      <td>Öğrencilere %20 İndirim</td>
+                      <td>1 Aralık 2026</td>
+                      <td>kampanya-sartlari.pdf</td>
+                      <td><button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button></td>
+                    </tr>
+                    <tr>
+                      <td>Yeni Şube: Umuttepe Kampüsü</td>
+                      <td>20 Kasım 2026</td>
+                      <td>acilis-afisi.jpg</td>
+                      <td><button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button></td>
+                    </tr>
+                    <tr>
+                      <td>Kış Menüsü Başladı</td>
+                      <td>10 Kasım 2026</td>
+                      <td>kis-menusu.docx, kis-menusu.pdf</td>
+                      <td><button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button></td>
+                    </tr>
+                    <tr>
+                      <td>2 Alana 1 Bedava Salı</td>
+                      <td>25 Ekim 2026</td>
+                      <td>sali-kampanyasi.pdf</td>
+                      <td><button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button></td>
+                    </tr>
+                    <tr>
+                      <td>Online Sipariş Başladı</td>
+                      <td>5 Ekim 2026</td>
+                      <td>—</td>
+                      <td><button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button></td>
+                    </tr>
+                    <tr>
+                      <td>Gönüllü Aşçılık Atölyesi</td>
+                      <td>15 Eylül 2026</td>
+                      <td>atolye-basvuru.docx</td>
+                      <td><button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <div class="alert alert-success admin-toast" id="toast" role="status" hidden></div>
+    <script src="../js/jquery.min.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

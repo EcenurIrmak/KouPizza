@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ürün Yönetimi | KOÜ Pizza Yönetim</title>
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="admin.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <nav class="navbar navbar-dark bg-dark">
+      <span class="navbar-brand mb-0">KOÜ Pizza · Yönetim Paneli</span>
+      <a class="btn btn-sm btn-warning" href="../index.html">Siteye Dön</a>
+    </nav>
+    <div class="container-fluid">
+      <div class="row">
+        <aside class="col-md-3 col-lg-2 p-3 bg-light">
+          <div class="list-group" role="navigation" aria-label="Yönetim menüsü">
+            <a class="list-group-item list-group-item-action" href="index.html">Panel</a>
+            <a class="list-group-item list-group-item-action active" href="urunler.html">Ürünler</a>
+            <a class="list-group-item list-group-item-action" href="duyurular.html">Duyurular</a>
+            <a class="list-group-item list-group-item-action" href="sayfalar.html">Sayfa İçerikleri</a>
+          </div>
+        </aside>
+        <main id="icerik" class="col-md-9 col-lg-10 p-4">
+          <h1 class="h3 mb-4">Ürün Yönetimi</h1>
+          <div class="row">
+            <div class="col-lg-5">
+              <form class="admin-form" data-tablo="#t-urun" data-cols="ad,kat,fiyat" novalidate>
+                <h2 class="h5">Yeni Ürün Ekle</h2>
+                <div class="form-group">
+                  <label for="ad">Ürün Adı</label>
+                  <input id="ad" name="ad" type="text" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label for="kat">Kategori</label>
+                  <select id="kat" name="kat" class="form-control">
+                    <option>Pizza</option>
+                    <option>Makarna</option>
+                    <option>İçecek</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="fiyat">Fiyat (₺)</label>
+                  <input id="fiyat" name="fiyat" type="number" class="form-control" required min="0">
+                </div>
+                <div class="form-group">
+                  <label for="aciklama">Açıklama</label>
+                  <textarea id="aciklama" name="aciklama" rows="4" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="ozellik">Özellikler (her satıra bir özellik)</label>
+                  <textarea id="ozellik" name="ozellik" rows="3" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="gorsel">Görseller</label>
+                  <input id="gorsel" type="file" class="form-control-file" accept="image/*" multiple>
+                </div>
+                <button class="btn btn-primary" type="submit">Kaydet</button>
+              </form>
+            </div>
+            <div class="col-lg-7">
+              <h2 class="h5">Mevcut Ürünler</h2>
+              <div class="table-responsive">
+                <table class="table table-sm table-striped" id="t-urun">
+                  <thead><tr><th>Ad</th><th>Kategori</th><th>Fiyat</th><th>İşlem</th></tr></thead>
+                  <tbody>
+                    <tr>
+                      <td>Margarita</td>
+                      <td>Pizza</td>
+                      <td>189 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-margarita.html">
+                          Görüntüle
+                        </a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Karışık Pizza</td>
+                      <td>Pizza</td>
+                      <td>229 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-karisik.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Sucuklu Pizza</td>
+                      <td>Pizza</td>
+                      <td>215 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-sucuklu.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Pepperoni Pizza</td>
+                      <td>Pizza</td>
+                      <td>239 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-pepperoni.html">
+                          Görüntüle
+                        </a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Mantarlı Pizza</td>
+                      <td>Pizza</td>
+                      <td>205 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-mantarli.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Dört Peynirli Pizza</td>
+                      <td>Pizza</td>
+                      <td>249 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-dortpeynir.html">
+                          Görüntüle
+                        </a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Penne Arrabbiata</td>
+                      <td>Makarna</td>
+                      <td>165 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-penne.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Fettuccine Alfredo</td>
+                      <td>Makarna</td>
+                      <td>179 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-alfredo.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Ev Yapımı Limonata</td>
+                      <td>İçecek</td>
+                      <td>55 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-limonata.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Köpüklü Ayran</td>
+                      <td>İçecek</td>
+                      <td>35 ₺</td>
+                      <td>
+                        <a class="btn btn-sm btn-outline-secondary" href="../urun-ayran.html">Görüntüle</a>
+                        <button class="btn btn-sm btn-outline-danger sil" type="button">Sil</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <div class="alert alert-success admin-toast" id="toast" role="status" hidden></div>
+    <script src="../js/jquery.min.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

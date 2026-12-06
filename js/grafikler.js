@@ -1,0 +1,6 @@
+(function(){var t='#fff',g='rgba(255,255,255,.15)',c=['#fac564','#e4572e','#76b041','#4ea5d9','#a05195'];
+Chart.defaults.color=t;Chart.defaults.borderColor=g;
+new Chart(c1,{type:'line',data:{labels:['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],datasets:[{label:'Sipariş',data:[3200,3400,3900,4100,4300,3000,2100,2300,5200,5800,6100,6400],borderColor:c[0],backgroundColor:'rgba(250,197,100,.2)',fill:true,tension:.3}]}});
+new Chart(c2,{type:'doughnut',data:{labels:['Pizza','Makarna','İçecek'],datasets:[{data:[58,23,19,],backgroundColor:c}]}});
+new Chart(c3,{type:'bar',data:{labels:['Umuttepe Kampüs','Derince','İzmit Merkez'],datasets:[{label:'Günlük sipariş',data:[95,38,52],backgroundColor:c.slice(0,3)}]},options:{plugins:{legend:{display:false}}}});
+new Chart(c4,{type:'radar',data:{labels:['Lezzet','Hız','Fiyat','Temizlik','Servis'],datasets:[{label:'Puan (5 üzerinden)',data:[4.8,3.9,4.1,4.8,4.5],borderColor:c[0],backgroundColor:'rgba(250,197,100,.25)'}]},options:{scales:{r:{min:0,max:5,angleLines:{color:g},grid:{color:g},pointLabels:{color:t}}}}});})();

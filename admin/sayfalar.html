@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sayfa İçerikleri | KOÜ Pizza Yönetim</title>
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="admin.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <nav class="navbar navbar-dark bg-dark">
+      <span class="navbar-brand mb-0">KOÜ Pizza · Yönetim Paneli</span>
+      <a class="btn btn-sm btn-warning" href="../index.html">Siteye Dön</a>
+    </nav>
+    <div class="container-fluid">
+      <div class="row">
+        <aside class="col-md-3 col-lg-2 p-3 bg-light">
+          <div class="list-group" role="navigation" aria-label="Yönetim menüsü">
+            <a class="list-group-item list-group-item-action" href="index.html">Panel</a>
+            <a class="list-group-item list-group-item-action" href="urunler.html">Ürünler</a>
+            <a class="list-group-item list-group-item-action" href="duyurular.html">Duyurular</a>
+            <a class="list-group-item list-group-item-action active" href="sayfalar.html">Sayfa İçerikleri</a>
+          </div>
+        </aside>
+        <main id="icerik" class="col-md-9 col-lg-10 p-4">
+          <h1 class="h3 mb-4">Sayfa İçerikleri</h1>
+          <form class="admin-form" data-tablo="" novalidate>
+            <div class="form-group">
+              <label for="sayfa">Düzenlenecek sayfa</label>
+              <select id="sayfa" class="form-control">
+                <option>Hakkımızda</option>
+                <option>Misyon</option>
+                <option>Vizyon</option>
+                <option>Birimlerimiz</option>
+                <option>İletişim bilgileri (adres, telefon, e-posta)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sbaslik">Sayfa Başlığı</label>
+              <input id="sbaslik" name="sbaslik" type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="sicerik">İçerik</label>
+              <textarea id="sicerik" name="sicerik" rows="8" class="form-control" required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="sgorsel">Görsel</label>
+              <input id="sgorsel" type="file" class="form-control-file" accept="image/*">
+            </div>
+            <button class="btn btn-primary" type="submit">Kaydet</button>
+          </form>
+        </main>
+      </div>
+    </div>
+    <div class="alert alert-success admin-toast" id="toast" role="status" hidden></div>
+    <script src="../js/jquery.min.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
